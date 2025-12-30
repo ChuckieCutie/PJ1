@@ -1,0 +1,18 @@
+<<<<<<< HEAD
+﻿@import "tailwindcss";
+=======
+﻿@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+    margin: 0;
+    background-color: #f0f9ff; /* Màu xanh nền trời nhạt */
+}
+
+/* Đảm bảo game luôn tràn màn hình */
+#root {
+    width: 100vw;
+    height: 100vh;
+}
+>>>>>>> e20d76a7095ec5768d103affda4b8be0a16ad69d
